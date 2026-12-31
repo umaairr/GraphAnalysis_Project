@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+networkx>=3.2
+matplotlib
+openpyxl

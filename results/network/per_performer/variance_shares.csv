@@ -1,0 +1,7 @@
+metric,performer,emotion,interaction,residual
+mean_strength,0.098,0.085,0.13,0.687
+density_r>0.5,0.096,0.084,0.136,0.685
+w_clustering,0.096,0.082,0.13,0.692
+w_modularity,0.089,0.047,0.11,0.754
+r_Arms–UpperTrunk,0.068,0.097,0.107,0.728
+r_Head–Shoulders,0.073,0.032,0.107,0.789

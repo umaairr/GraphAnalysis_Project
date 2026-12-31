@@ -1,0 +1,17 @@
+metric,"17 nodes, agreement >= 50%","19 nodes, fully clean recs",main: 17 nodes
+clustering_r>0.5,0.0,0.0,0.0
+clustering_top30%,0.0113,0.0033,0.0001
+density_r>0.3,0.0,0.0,0.0
+density_r>0.5,0.0,0.0,0.0
+density_r>0.7,0.0,0.0,0.0
+efficiency_top30%,0.0214,0.0015,0.0059
+mean_r,0.0,0.0,0.0
+mean_strength,0.0,0.0,0.0
+modularity_top30%,0.0214,0.013,0.0323
+r_Arms–UpperTrunk,0.0,0.0,0.0
+r_Head–Neck,0.0163,0.0003,0.0008
+r_Head–Shoulders,0.0194,0.0001,0.0001
+r_LeftHand–RightHand,0.0,0.0,0.0
+w_clustering,0.0,0.0,0.0
+w_modularity,0.0,0.0,0.0
+w_n_communities,0.0001,0.0,0.0

@@ -1,0 +1,11 @@
+# Raw data stays on Google Drive (see README), never in the repo
+Dataset/
+Integrated_Data/
+Network_Results/
+*.npz
+*.xlsx
+
+# Notebook / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
